@@ -1,0 +1,18 @@
+{
+    "os": "Linux-5.9.0-050900-generic-x86_64-with-debian-buster-sid",
+    "python": "3.7.6",
+    "heartbeatAt": "2021-07-07T18:59:53.078185",
+    "startedAt": "2021-07-07T18:59:50.215006",
+    "docker": null,
+    "gpu": "GeForce RTX 3080",
+    "gpu_count": 1,
+    "cpu_count": 24,
+    "cuda": null,
+    "args": [],
+    "state": "running",
+    "program": "/media/ubuntu/Data/project/DLAD/Ex3/claudio_imp/train.py",
+    "codePath": "train.py",
+    "host": "ubuntu-3080",
+    "username": "ubuntu",
+    "executable": "/media/ubuntu/Data/tools/anaconda3/bin/python"
+}

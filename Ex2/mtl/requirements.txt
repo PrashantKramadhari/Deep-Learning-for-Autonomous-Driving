@@ -1,0 +1,7 @@
+# Requirements fit with Deep Learning AMI pytorch_p36 environment to avoid unnecessary up/downgrades
+boto3==1.17.15
+matplotlib==3.3.4
+Pillow==8.1.0
+wandb==0.10.22
+test-tube==0.7.3
+tqdm==4.57.0

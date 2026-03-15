@@ -1,0 +1,10 @@
+
+Epoch 0:   0%|                                                                                                                      | 0/3712 [00:00<?, ?it/s]
+  | Name     | Type               | Params
+------------------------------------------------
+0 | model    | Model              | 745 K
+1 | reg_loss | RegressionLoss     | 0
+2 | cls_loss | ClassificationLoss | 0
+------------------------------------------------
+745 K     Trainable params
+0         Non-trainable params
